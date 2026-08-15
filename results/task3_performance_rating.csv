@@ -1,0 +1,20 @@
+EMP_ID,FIRST_NAME,LAST_NAME,GENDER,DEPARTMENT,EMP_RATING,PERFORMANCE_CATEGORY
+E057,Dorothy,Wilson,F,HEALTHCARE,1,Low Performance
+E532,Claire,Brennan,F,AUTOMOTIVE,1,Low Performance
+E620,Katrina,Allen,F,RETAIL,1,Low Performance
+E010,William,Butler,M,AUTOMOTIVE,2,Moderate Performance
+E245,Nian,Zhen,M,RETAIL,2,Moderate Performance
+E505,Chad,Wilson,M,HEALTHCARE,2,Moderate Performance
+E583,Janet,Hale,F,RETAIL,2,Moderate Performance
+E005,Eric,Hoffman,M,FINANCE,3,Moderate Performance
+E260,Roy,Collins,M,RETAIL,3,Moderate Performance
+E403,Steve,Hoffman,M,FINANCE,3,Moderate Performance
+E103,Emily,Grove,F,FINANCE,4,Moderate Performance
+E428,Pete,Allen,M,AUTOMOTIVE,4,Moderate Performance
+E478,David,Smith,M,RETAIL,4,Moderate Performance
+E612,Tracy,Norris,F,RETAIL,4,Moderate Performance
+E640,Jenifer,Jhones,F,RETAIL,4,Moderate Performance
+E001,Arthur,Black,M,ALL,5,High Performance
+E052,Dianna,Wilson,F,HEALTHCARE,5,High Performance
+E083,Patrick,Voltz,M,HEALTHCARE,5,High Performance
+E204,Karene,Nowak,F,AUTOMOTIVE,5,High Performance

@@ -1,0 +1,6 @@
+-- Action 11: average salary by continent and country
+USE employee;
+SELECT CONTINENT, COUNTRY, ROUND(AVG(SALARY), 2) AS AVERAGE_SALARY
+FROM emp_record_table
+GROUP BY CONTINENT, COUNTRY
+ORDER BY CONTINENT, AVERAGE_SALARY DESC;
